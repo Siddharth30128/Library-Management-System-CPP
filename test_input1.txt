@@ -1,0 +1,15 @@
+admin
+1234
+1
+301
+Test Book
+Some Author
+4
+301
+1
+Alice
+alice@example.com
+555-0002
+5
+0
+
